@@ -95,7 +95,7 @@ Vaya a la siguiente ruta para aprender a instalar GNS3 en el sistema operativo d
 
 ## 📌 Configuración de imágenes y dispositivos
 
-Vaya a la siguiente ruta paso a paso para configurar las imágenes y dispositivos GNS3: <a href="#" target="_blank">Aquí</a>.
+Vaya a la siguiente ruta paso a paso para configurar las imágenes y dispositivos GNS3: <a href="https://github.com/gherrada22/GNS3-Guide/tree/main/Image%20and%20Device%20Configuration" target="_blank">Aquí</a>.
 
 ## ❤ Cómo apoyar
 
