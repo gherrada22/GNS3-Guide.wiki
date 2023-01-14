@@ -110,6 +110,9 @@ Vaya a la siguiente ruta paso a paso para configurar las imágenes y dispositivo
 - Compartir el proyecto: Si conoces a alguien que pueda estar interesado en el proyecto, compártelo con él.
 
 
+## 🔰 NOTA
+
+`Esta guía se irá actualizando continuamente (desde el nivel básico hasta el experto). ¡Saludos! :)`
 
 &nbsp;
 
